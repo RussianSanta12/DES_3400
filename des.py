@@ -1,19 +1,9 @@
-#!/usr/bin/env python3
-"""Simple DES implementation for educational use.
-
-Usage:
-  python encrypt.py --encrypt "your text"
-  python encrypt.py --test    # runs a quick self-test
-"""
 from __future__ import annotations
-from typing import List, Tuple
+from typing import List
 from PIL import Image
-from PIL.PngImagePlugin import PngInfo
-import os
-import secrets
 import argparse
 
-# DES tables 
+
 IP = [58, 50, 42, 34, 26, 18, 10, 2,
 	  60, 52, 44, 36, 28, 20, 12, 4,
 	  62, 54, 46, 38, 30, 22, 14, 6,
